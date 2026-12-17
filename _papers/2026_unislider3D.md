@@ -18,9 +18,6 @@ links:
 - name: arXiv
   type: arxiv 
   url: 'https://arxiv.org/abs/2612.27192'
-- name: Website
-  type: website
-  url: 'https://color.cvc.uab.cat/perceptual3dslider/'
 citation: 
   linkname: unislider3D
   text: >
