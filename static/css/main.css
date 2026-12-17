@@ -429,8 +429,12 @@ label:after {
 }
 
 
-label:after {
+label:after,
+.coauthors summary h3::after {
   content: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' height='20' width='20' viewBox='0 0 320 512'><path fill='rgb(128,128,128)' d='M143 352L7 216c-9-9-9-24 0-34l23-22c9-10 24-10 34 0l96 96 96-96c10-10 25-10 34 0l23 22c9 10 9 25 0 34L177 352c-9 10-25 10-34 0z'/></svg>");
+}
+
+label:after {
   left: 50%;
 }
 
@@ -461,7 +465,8 @@ input[type="checkbox"] ~ ul {
   padding-bottom: 0;  /* Stripped out unnecessary padding */
 }
 
-[type="checkbox"]:checked + label:after {
+[type="checkbox"]:checked + label:after,
+.coauthors[open] summary h3::after {
   content: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' height='20' width='20' viewBox='0 0 320 512'><path fill='rgb(128,128,128)' d='M177 160l136 136c9 9 9 24 0 34l-23 22c-9 10-24 10-34 0l-96-96-96 96c-10 10-25 10-34 0L7 330c-9-10-9-25 0-34l136-136c9-10 25-10 34 0z'/></svg>");
 }
 
@@ -498,7 +503,7 @@ input[type="checkbox"] ~ ul {
 }
 
 .coauthors {
-  margin-top: 1.5rem;
+  margin-top: 5rem;
 }
 
 .coauthors summary {
@@ -518,19 +523,12 @@ input[type="checkbox"] ~ ul {
 }
 
 .coauthors summary h3::after {
-  content: "";
   position: absolute;
   top: 50%;
-  left: calc(100% + 0.6em);
-  width: 0.42em;
-  height: 0.42em;
-  border-right: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
-  transform: translateY(-70%) rotate(45deg);
-}
-
-.coauthors[open] summary h3::after {
-  transform: translateY(-30%) rotate(225deg);
+  left: calc(100% + 0.35em);
+  height: 20px;
+  line-height: 1;
+  transform: translateY(-50%);
 }
 
 .coauthor-names {
