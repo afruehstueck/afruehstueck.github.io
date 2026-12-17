@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  UniSlider3D and AlignDeformer published on arXiv
+title:  3D Sliders and AlignDeformer published on arXiv
 tags:
 - News
 - Paper
