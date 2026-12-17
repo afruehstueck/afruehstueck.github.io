@@ -3,6 +3,7 @@
 
 # Jekyll build
 /_site/
+/_data/paper_creation.json
 .jekyll-metadata
 Gemfile.lock
 

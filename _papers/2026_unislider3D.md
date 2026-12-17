@@ -18,8 +18,8 @@ links:
 - name: arXiv
   type: arxiv 
   url: 'https://arxiv.org/abs/2612.27192'
-- name: Code
-  type: github
+- name: Website
+  type: website
   url: 'https://color.cvc.uab.cat/perceptual3dslider/'
 citation: 
   linkname: unislider3D

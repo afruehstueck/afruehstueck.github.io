@@ -19,8 +19,8 @@ links:
 - name: arXiv
   type: arxiv 
   url: 'https://arxiv.org/abs/2612.26059'
-- name: Code
-  type: github
+- name: Project Page
+  type: website
   url: 'https://threedle.github.io/aligndeformer/'
 citation: 
   linkname: aligndeformer

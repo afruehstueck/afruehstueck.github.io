@@ -19,6 +19,9 @@ links:
 - name: arXiv
   type: arxiv 
   url: 'https://arxiv.org/abs/2606.16457'
+- name: Project Page
+  type: website
+  url: 'https://johnberg1.github.io/resedit/'
 citation: 
   linkname: resedit
   text: >

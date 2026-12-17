@@ -18,8 +18,8 @@ links:
 - name: arXiv
   type: arxiv 
   url: 'https://arxiv.org/abs/2610.06831'
-- name: Code
-  type: github
+- name: Project Page
+  type: website
   url: 'https://color.cvc.uab.cat/unislider/'
 citation: 
   linkname: unislider

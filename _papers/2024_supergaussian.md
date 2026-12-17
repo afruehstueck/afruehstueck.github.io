@@ -25,6 +25,9 @@ links:
 - name: arXiv
   type: arxiv 
   url: 'https://arxiv.org/abs/2406.00609'
+- name: Project Page
+  type: website
+  url: 'https://supergaussian.github.io/'
 citation: 
   linkname: superGaussian
   text: >

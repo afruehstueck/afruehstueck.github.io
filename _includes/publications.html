@@ -3,7 +3,12 @@
   <div class="panel panel-default">
     <div class="panel-body">
 		<h2>Publications</h2>
-		{% assign sorted_papers = site.papers | sort: "year" | reverse %}
+		{% assign paper_groups = site.papers | group_by_exp: "paper", "paper.year | append: ':' | append: site.data.paper_creation[paper.path]" | sort: "name" | reverse %}
+		{% assign sorted_papers = "" | split: "" %}
+		{% for group in paper_groups %}
+			{% assign papers_in_group = group.items | sort: "path" %}
+			{% assign sorted_papers = sorted_papers | concat: papers_in_group %}
+		{% endfor %}
 		{% for paper in sorted_papers %}
 			<div class="imgbox">
 				<div class="thumb_left shaded">
@@ -46,6 +51,8 @@
 								"fas fa-file-pdf"
 							{% elsif link.type == 'arxiv' %}
 								"ai ai-arxiv ai-1x"
+							{% elsif link.type == 'website' %}
+								"fa-solid fa-globe"
 							{% else %}
 								"fas fa-link"
 							{% endif %}
@@ -103,6 +110,8 @@
 							   "fas fa-file-pdf"
 						   {% elsif link.type == 'arxiv' %}
 							   "ai ai-arxiv ai-1x"
+						   {% elsif link.type == 'website' %}
+							   "fa-solid fa-globe"
 						   {% else %}
 							   "fas fa-link"
 						   {% endif %}
