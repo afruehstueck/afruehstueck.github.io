@@ -502,12 +502,42 @@ input[type="checkbox"] ~ ul {
 }
 
 .coauthors summary {
+  display: block;
+  text-align: center;
   cursor: pointer;
+}
+
+.coauthors summary::-webkit-details-marker {
+  display: none;
+}
+
+.coauthors summary h3 {
+  display: inline-block;
+  position: relative;
+  margin: 0;
+}
+
+.coauthors summary h3::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 0.6em);
+  width: 0.42em;
+  height: 0.42em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-70%) rotate(45deg);
+}
+
+.coauthors[open] summary h3::after {
+  transform: translateY(-30%) rotate(225deg);
 }
 
 .coauthor-names {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
   gap: 0.3em 0.85em;
   font-size: 0.875em;
   margin-top: 0.5em;

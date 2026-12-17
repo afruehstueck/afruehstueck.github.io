@@ -7,14 +7,14 @@
 {% assign coauthor_groups = coauthors | uniq | group_by_exp: "name", "name | split: ' ' | last | downcase" | sort: "name" %}
 
 <details class="coauthors">
-  <summary>Research Coauthors</summary>
+  <summary><h3>Collaborators</h3></summary>
   <p class="coauthor-names">
     {% for group in coauthor_groups %}
       {% assign names = group.items | sort_natural %}
       {% for name in names %}
         {% unless name == site.author or name == 'Anna Hadwiger' or name == 'Anna Fruehstueck' %}
           {% assign profile = site.data.coauthor_links[name] %}
-          <span>{% if profile %}<a href="{{ profile | escape }}">{{ name | escape }}</a>{% else %}{{ name | escape }}{% endif %}</span>
+          <span>{% if profile %}<a href="{{ profile | escape }}" target="_blank" rel="noopener noreferrer">{{ name | escape }}</a>{% else %}{{ name | escape }}{% endif %}</span>
         {% endunless %}
       {% endfor %}
     {% endfor %}
