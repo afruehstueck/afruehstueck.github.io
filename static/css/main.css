@@ -496,6 +496,23 @@ input[type="checkbox"] ~ ul {
   max-height: none;
   overflow: visible;
 }
+
+.coauthors {
+  margin-top: 1.5rem;
+}
+
+.coauthors summary {
+  cursor: pointer;
+}
+
+.coauthor-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3em 0.85em;
+  font-size: 0.875em;
+  margin-top: 0.5em;
+}
+
 /* When expanded, make the WHOLE news block scroll */
 .news-scroll:has(#check_id:checked){
   max-height: 60vh;          /* tweak: 50–70vh */

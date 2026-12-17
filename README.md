@@ -11,3 +11,8 @@ Set **Settings → Pages → Build and deployment → Source** to **GitHub Actio
 so the Pages workflow can read the full Git history before building. For a local
 preview with the same ordering, run `python3 _scripts/paper_creation.py` before
 `bundle exec jekyll serve`. Rerun the script after committing new papers.
+
+The home page's Research Coauthors list comes from `authors` in `_papers/` and
+updates on every Jekyll build. Use a consistent spelling for repeat coauthors.
+To link a name, add its exact spelling and website to `_data/coauthor_links.yml`.
+Names without a URL appear as plain text.
